@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  melike-chart:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-09-10T16:19:45.602281143+03:00"
+    description: A Helm chart for Kubernetes
+    digest: d174cab39290d74e280de5ebfebbbcb2ff15ca98f77aeb09e95e42f55184c019
+    name: melike-chart
+    type: application
+    urls:
+    - melike-chart-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-09-10T16:19:45.601600129+03:00"
